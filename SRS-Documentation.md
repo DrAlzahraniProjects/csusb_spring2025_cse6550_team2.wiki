@@ -1,4 +1,5 @@
 # Software Requirements Specifications
+
 for
 
 SE CSUSB Study Abroad chatbot
@@ -44,7 +45,7 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 - [Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#other-requirements)
 - [Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#appendices)
 # 1. Introduction
-The Introduction section provides a high-level overview of the CSUSB Study Abroad Chatbot and its objectives. It outlines the chatbot’s role in assisting students with study abroad information, scholarships, visa requirements, and application processes. By leveraging AI, the chatbot ensures instant and accurate responses, reducing administrative workload. This section also establishes the purpose, audience, and scope of the project. The chatbot is designed for seamless web-based deployment, ensuring accessibility for students and university staf
+ The Software Requirements Specification (SRS) describes the requirements of CSUSB study abroad Chatbot, it is an AI-powered virtual assistant designed to help students, faculty, and staff navigate various services at California State University, San Bernardino (CSUSB). This chatbot serves as a support system, providing instant answers to frequently asked questions related to admissions, financial aid, class schedules, campus resources, and more. By integrating natural language processing (NLP) and machine learning, the chatbot enhances user experience by offering quick and accurate responses, reducing wait times, and ensuring that students can access critical information anytime, anywhere. Whether you're looking for details on campus events, academic policies, or student services, the CSUSB Chatbot is a reliable and efficient tool that improves engagement and streamlines communication within the university community
 # 1.1 Purpose
 The CSUSB Study Abroad Chatbot is designed to serve as a virtual assistant for students seeking information about study abroad programs. The primary goal is to provide instant, accurate, and comprehensive responses to queries related to study opportunities, visa requirements, available scholarships, application procedures, and cultural adaptation for international education. The chatbot aims to improve accessibility and convenience for students while reducing the workload on university staff by handling frequently asked questions efficiently. By integrating artificial intelligence and natural language processing, this chatbot enhances the user experience by offering real-time assistance, making the study abroad process more manageable and less overwhelming for students.
 # 1.2 Document Conventions
