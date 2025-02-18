@@ -1,4 +1,6 @@
-<img width="545" alt="low fertility csusb study abroad agent" src="https://github.com/user-attachments/assets/05814653-82fb-4312-898e-a375f612fe39" />
+
+![Screenshot 2025-02-17 214104](https://github.com/user-attachments/assets/8ecf0af0-7a5d-46e5-bd53-275080789018)
+
 
 low fidelity diagram
 
