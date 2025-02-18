@@ -13,34 +13,34 @@ The **CSUSB Study Abroad Chatbot** is an AI-powered assistant designed to help s
 
 ## Questions the Chatbot Can Answer
 
-### 1. What study abroad programs does CSUSB offer?
+### 1. Does CSUSB offer study abroad programs?
 The chatbot provides information about CSUSB-approved programs, including exchange partnerships and direct enrollment options.
 
-### 2. How do I apply for a study abroad program?
+### 2. Can I apply for a study abroad program at CSUSB?
 It outlines the step-by-step application process, including deadlines and required documents.
 
-### 3. How is the living situation in Toronto?
+### 3. Is Toronto a good place for students to live while studying abroad?
 The chatbot provides details about living in Toronto, including popular student neighborhoods, housing options, cost of living, and budgeting tips.
 
-### 4. What's the visa process if I get admission to the University of Seoul?
+### 4. Do I need a visa to study at the University of Seoul?
 It explains the visa application process for students admitted to the University of Seoul, covering visa types, required documents, application steps, and additional tips.
 
-### 5. If I know only one language that is English, can I study in South Korea or Taiwan?
+### 5. Can I study in South Korea or Taiwan if I only know English?
 The chatbot provides information about English-taught programs, language support services, and cultural adaptation programs available in South Korea and Taiwan.
 
 ## Questions the Chatbot Cannot Answer
 
-### 1. When will the Study Abroad 101 information sessions be held?
+### 1. Is there a set date for the Study Abroad 101 information sessions?
 The chatbot does not provide specific event dates but directs students to the official CSUSB Study Abroad website for the most updated schedule.
 
-### 2. When is the deadline to apply for Concordia University for the summer semester?
+### 2. Is the application deadline for Concordia University's summer semester available here?
 The chatbot cannot provide specific application deadlines for external universities and instead directs users to the respective university’s website.
 
-### 3. Which universities are under CSUSB-approved direct enrollment programs?
+### 3. Does the chatbot provide a full list of CSUSB-approved direct enrollment universities?
 The chatbot does not generate an exhaustive list of universities; instead, it refers students to the official CSUSB website or study abroad advisors for accurate information.
 
-### 4. Which scholarships are available under the study abroad program?
+### 4. Does the chatbot list all available study abroad scholarships?
 The chatbot lists scholarships beyond the CSUSB website, which is incorrect.
 
-### 5. What is the internal deadline for the Fulbright Scholarship application set by CSUSB?
-The chatbot does not provide specific internal deadlines for the Fulbright Scholarship but directs students to the Study Abroad Office for confirmation.
+### 5. Is the internal deadline for the Fulbright Scholarship application set by CSUSB available here?
+The chatbot does not provide specific internal deadlines for the Fulbright Scholarship but directs students to the Study Abroad website for confirmation.
