@@ -6,7 +6,7 @@ SE CSUSB Study Abroad chatbot
 
 Prepared by
 
-Name: Konda, Sathish([sathish.konda6791@coyote.csusb.edu](mailto:sathish.konda6791@coyote.csusb.edu))
+Name: Konijeti, Balaji([balaji.konijeti2550@coyote.csusb.edu](balaji.konijeti2550@coyote.csusb.edu))
 
 Group Name: [csusb_spring2025_cse6550_team2](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2)
 
