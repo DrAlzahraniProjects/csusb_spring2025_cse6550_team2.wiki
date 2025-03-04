@@ -112,7 +112,7 @@ The CSUSB Study Abroad Agent is built using Python and the Streamlit framework f
 # 3.4 Communication Interfaces
 The CSUSB Study Abroad Agent communicates with the AI processing service using RESTful API calls. These interactions use JSON-formatted requests and responses to ensure lightweight and efficient data exchange. Note that in this deployment, the chatbot does not use HTTPS encryption. The system is designed to handle a moderate number of concurrent user requests (support for 500 concurrent users is not a requirement). If the AI API becomes unavailable, error handling mechanisms provide fallback messages and direct users to alternative resources, such as the official CSUSB Study Abroad website.
 # 3.5 Low Fidelity Design
-![image](https://github.com/user-attachments/assets/ac824a02-07f4-449a-b660-06f4eb08089a)
+![image](https://github.com/user-attachments/assets/144a9fc8-7b76-4b34-a085-7577fcc3db9c)
 
 # 3.6 Architecture Design
 ![image](https://github.com/user-attachments/assets/8f34fa83-75ac-4eaf-9fe8-946f3ab62e52)
