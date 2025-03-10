@@ -16,8 +16,9 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 ---
 
 # Table of Contents
-* [Introduction](#introduction)
-  >  [ Purpose](#11-purpose)
+
+* [1. Introduction](#introduction)
+  * [ Purpose](#11-purpose)
   * [1.2 Document Conventions](#12-document-conventions)
   * [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
   * [1.4 Product Scope](#14-product-scope)
