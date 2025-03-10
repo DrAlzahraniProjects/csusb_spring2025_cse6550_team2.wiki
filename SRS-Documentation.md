@@ -104,6 +104,8 @@ The success of the CSUSB Study Abroad Agent depends on a few key assumptions and
 # 3. External Interface Requirements
 # 3.1 User Interfaces
 The CSUSB Study Abroad Agent features an intuitive and user-friendly interface designed for users with varying technical skills. Built using Streamlit, it allows students to submit text-based queries about study abroad programs and receive immediate, accurate responses. Users can also provide feedback to help improve the system over time. Additionally, the agent can be hosted locally via Docker, ensuring easy deployment and consistent performance across different environments.
+![image](https://github.com/user-attachments/assets/144a9fc8-7b76-4b34-a085-7577fcc3db9c)
+
 
 # 3.2 Hardware Interfaces
 The CSUSB Study Abroad Agent does not require specialized hardware for model processing, as all model hardware is managed by Groq. Our only hardware requirements involve hosting the application locally or on a server. While Jupyter notebooks can be used for running the app or containing documentation, they are not intended for testing or development. Additionally, instead of using a database API, the agent scrapes the website and converts the data into a vector database for efficient querying.
@@ -126,6 +128,7 @@ The chatbot processes and responds to student questions about study abroad oppor
 
 # 4.2 System Feature 2: Feedback Mechanism
 To ensure continuous improvement, the chatbot includes a feedback system where students can rate responses for relevance and accuracy. After receiving an answer, users can give feedback with a thumbs up or thumbs down or select a predefined reason, such as "Information is outdated" or "Response is unclear." This feedback is stored in a database and periodically reviewed by the university IT team and study abroad advisors to help improve future responses. Note that there are no backups or recovery mechanisms in place for the feedback data, and the system is not necessarily supported by automated testing frameworks.
+![image](https://github.com/user-attachments/assets/8f34fa83-75ac-4eaf-9fe8-946f3ab62e52)
 
 # 5. Other Nonfunctional Requirements
 # 5.1 Performance Requirements
