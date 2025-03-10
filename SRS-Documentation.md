@@ -16,19 +16,20 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 ---
 
 # Table of Contents
--  [Introduction](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#introduction)
--   1.1 [Purpose](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#purpose)
--   1.2 [Product Scope](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-scope)
--   1.3 [Intended Audience and Reading Suggestions](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#intended-audience-and-reading-suggestions)
--    1.4 [Document Conventions](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#document-conventions)
--    1.5 [References](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#references)
+* [Introduction](#introduction)
+  * [1.1 Purpose](#11-purpose)
+  * [1.2 Document Conventions](#12-document-conventions)
+  * [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
+  * [1.4 Product Scope](#14-product-scope)
+  * [1.5 References](#15-references)
+
 - 2 [Overall Description](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#overall-description)
 -    2.1 [Product Perspective](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-perspective)
 -    2.2 [Product Features](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-features)
 -    2.3 [User Classes and Characteristics](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#user-classes-and-characteristics)
 -    2.4 [Operating Environment](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#operating-environment)
 -    2.5 [Design and Implementation Constraints](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#design-and-implementation-constraints)
--    2.6 [User Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_spring2025_team2/wiki/SRS-Documentation#user-documentation)
+-    2.6 [User Documentation](https://github.com/DrAlzahraniProjects/csusb_spring2025_team2/wiki/SRS-Documentation#user-documentation)
 -    2.7 [Assumptions and Dependencies](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#assumptions-and-dependencies)
 -  3 [External Interface Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#external-interface-requirements)
 - 3.1 [User Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#user-interfaces)
