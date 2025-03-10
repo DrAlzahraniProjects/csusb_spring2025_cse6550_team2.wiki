@@ -6,7 +6,7 @@ SE CSUSB Study Abroad chatbot
 
 Prepared by
 
-Name: Konijeti, Balaji([balaji.konijeti2550@coyote.csusb.edu](balaji.konijeti2550@coyote.csusb.edu))
+Name: Konda, Sathish([sathish.konda6791@coyote.csusb.edu](sathish.konda6791@coyote.csusb.edu))
 
 Group Name: [csusb_spring2025_cse6550_team2](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2)
 
@@ -17,37 +17,40 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 
 # Table of Contents
 
-  [1. Introduction](#introduction)
-    [ Purpose](#11-purpose)
-  [1.2 Document Conventions](#12-document-conventions)
-  [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
-  [1.4 Product Scope](#14-product-scope)
- [1.5 References](#15-references)
+<p style="margin-left: 20px;">
+1 <a href="#1-introduction">Introduction</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1.1 <a href="#11-purpose">Purpose</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1.2 <a href="#12-document-conventions">Document Conventions</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1.3 <a href="#13-intended-audience-and-reading-suggestions">Intended Audience and Reading Suggestions</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1.4 <a href="#14-product-scope">Product Scope</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1.5 <a href="#15-references">References</a><br>
+2 <a href="#2-overall-description">Overall Description</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.1 <a href="#21-product-perspective">Product Perspective</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.2 <a href="#22-product-features">Product Features</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.3 <a href="#23-user-classes-and-characteristics">User Classes and Characteristics</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.4 <a href="#24-operating-environment">Operating Environment</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.5 <a href="#25-design-and-implementation-constraints">Design and Implementation Constraints</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.6 <a href="#26-user-documentation">User Documentation</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;2.7 <a href="#27-assumptions-and-dependencies">Assumptions and Dependencies</a><br>
+3 <a href="#3-external-interface-requirements">External Interface Requirements</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;3.1 <a href="#31-user-interfaces">User Interfaces</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;3.2 <a href="#32-hardware-interfaces">Hardware Interfaces</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;3.3 <a href="#33-software-interfaces">Software Interfaces</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;3.4 <a href="#34-communication-interfaces">Communication Interfaces</a><br>
+4 <a href="#4-system-features">System Features</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;4.1 <a href="#41-system-feature-1-query-answering">System Feature 1: Query Answering</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;4.2 <a href="#42-system-feature-2-feedback-mechanism">System Feature 2: Feedback Mechanism</a><br>
+5 <a href="#5-other-nonfunctional-requirements">Other Nonfunctional Requirements</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.1 <a href="#51-performance-requirements">Performance Requirements</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.2 <a href="#52-safety-requirements">Safety Requirements</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.3 <a href="#53-security-requirements">Security Requirements</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.4 <a href="#54-software-quality-attributes">Software Quality Attributes</a><br>
+6 <a href="#6-other-requirements">Other Requirements</a><br>
+7 <a href="#7-appendices">Appendices</a>
+</p>
 
-- 2 [Overall Description](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#overall-description)
--    2.1 [Product Perspective](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-perspective)
--    2.2 [Product Features](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-features)
--    2.3 [User Classes and Characteristics](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#user-classes-and-characteristics)
--    2.4 [Operating Environment](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#operating-environment)
--    2.5 [Design and Implementation Constraints](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#design-and-implementation-constraints)
--    2.6 [User Documentation](https://github.com/DrAlzahraniProjects/csusb_spring2025_team2/wiki/SRS-Documentation#user-documentation)
--    2.7 [Assumptions and Dependencies](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#assumptions-and-dependencies)
--  3 [External Interface Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#external-interface-requirements)
-- 3.1 [User Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#user-interfaces)
-- 3.2 [Hardware Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#hardware-interfaces)
-- 3.3 [Software Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#software-interfaces)
-- 3.4 [Communication Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#communication-interfaces)
-- 4 [System Features](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-features)
-- 4.1 [System Feature 1: Query Answering](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-feature-1-query-answering)
-- 4.2 [System Feature 2: Feedback Mechanism](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-feature-2-feedback-mechanism)
-- 5 [Other Nonfunctional Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#other-nonfunctional-requirements)
--  5.1 [Performance Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#performance-requirements)
--  5.2 [Safety Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#safety-requirements)
--  5.3 [Security Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#security-requirements)
--  5.4 [Software Quality Attributes](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#software-quality-attributes)
-- 6 [Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#other-requirements)
-- 7 [Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#appendices)
 
+  
 # 1. Introduction
  The Software Requirements Specification (SRS) describes the requirements of the CSUSB Study Abroad Chatbot, an AI-powered virtual assistant designed to help students, faculty, and staff navigate various services at California State University, San Bernardino (CSUSB). This chatbot serves as a support system, providing instant answers to frequently asked questions related to admissions, financial aid, class schedules, campus resources, and more. By integrating natural language processing (NLP) and Large Language Model Meta AI (LLaMA), the chatbot enhances user experience by offering quick and accurate responses, reducing wait times, and ensuring that students can access critical information anytime, anywhere. Whether you're looking for details on campus events, academic policies, or student services, the CSUSB Chatbot is a reliable and efficient tool that improves engagement and streamlines communication within the university community.
 # 1.1 Purpose
