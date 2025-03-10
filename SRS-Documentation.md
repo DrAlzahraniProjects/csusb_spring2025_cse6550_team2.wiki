@@ -17,12 +17,12 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 
 # Table of Contents
 
-* [1. Introduction](#introduction)
-  * [ Purpose](#11-purpose)
-  * [1.2 Document Conventions](#12-document-conventions)
-  * [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
-  * [1.4 Product Scope](#14-product-scope)
-  * [1.5 References](#15-references)
+  [1. Introduction](#introduction)
+    [ Purpose](#11-purpose)
+  [1.2 Document Conventions](#12-document-conventions)
+  [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
+  [1.4 Product Scope](#14-product-scope)
+ [1.5 References](#15-references)
 
 - 2 [Overall Description](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#overall-description)
 -    2.1 [Product Perspective](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#product-perspective)
@@ -37,8 +37,6 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 - 3.2 [Hardware Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#hardware-interfaces)
 - 3.3 [Software Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#software-interfaces)
 - 3.4 [Communication Interfaces](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#communication-interfaces)
-- 3.5 [Low Fidelity Design](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#low-fidelity-design)
-- 3.6 [Architecture Design](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#architecture-design)
 - 4 [System Features](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-features)
 - 4.1 [System Feature 1: Query Answering](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-feature-1-query-answering)
 - 4.2 [System Feature 2: Feedback Mechanism](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2/wiki/SRS-Documentation#system-feature-2-feedback-mechanism)
@@ -105,8 +103,7 @@ The success of the CSUSB Study Abroad Agent depends on a few key assumptions and
 # 3.1 User Interfaces
 The CSUSB Study Abroad Agent features an intuitive and user-friendly interface designed for users with varying technical skills. Built using Streamlit, it allows students to submit text-based queries about study abroad programs and receive immediate, accurate responses. Users can also provide feedback to help improve the system over time. Additionally, the agent can be hosted locally via Docker, ensuring easy deployment and consistent performance across different environments.
  
-**Fig.1: Low Fidelity Design**
-
+# Fig.1 : Low Fidelity Design For CSUSB Study Abroad Chatbot
 
 ![image](https://github.com/user-attachments/assets/144a9fc8-7b76-4b34-a085-7577fcc3db9c)
 
@@ -120,11 +117,6 @@ The CSUSB Study Abroad Agent is built using Python and the Streamlit framework f
 
 # 3.4 Communication Interfaces
 The CSUSB Study Abroad Agent communicates with the AI processing service using RESTful API calls. These interactions use JSON-formatted requests and responses to ensure lightweight and efficient data exchange. Note that in this deployment, the chatbot does not use HTTPS encryption. The system is designed to handle a moderate number of concurrent user requests (support for 500 concurrent users is not a requirement). If the AI API becomes unavailable, error handling mechanisms provide fallback messages and direct users to alternative resources, such as the official CSUSB Study Abroad website.
-# 3.5 Low Fidelity Design
-![image](https://github.com/user-attachments/assets/144a9fc8-7b76-4b34-a085-7577fcc3db9c)
-
-# 3.6 Architecture Design
-![image](https://github.com/user-attachments/assets/8f34fa83-75ac-4eaf-9fe8-946f3ab62e52)
 
 
 # 4. System Features
@@ -133,8 +125,7 @@ The chatbot processes and responds to student questions about study abroad oppor
 
 # 4.2 System Feature 2: Feedback Mechanism
 To ensure continuous improvement, the chatbot includes a feedback system where students can rate responses for relevance and accuracy. After receiving an answer, users can give feedback with a thumbs up or thumbs down or select a predefined reason, such as "Information is outdated" or "Response is unclear." This feedback is stored in a database and periodically reviewed by the university IT team and study abroad advisors to help improve future responses. Note that there are no backups or recovery mechanisms in place for the feedback data, and the system is not necessarily supported by automated testing frameworks.
-
-   **Fig.2: Architecture Design**
+ # Fig.2 : Architecture Design
 
 ![image](https://github.com/user-attachments/assets/8f34fa83-75ac-4eaf-9fe8-946f3ab62e52)
 
