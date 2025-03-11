@@ -142,7 +142,7 @@ The chatbot processes and responds to student questions about study abroad oppor
 To ensure continuous improvement, the chatbot includes a feedback system where students can rate responses for relevance and accuracy. After receiving an answer, users can give feedback with a thumbs up or thumbs down or select a predefined reason, such as "Information is outdated" or "Response is unclear." This feedback is stored in a database and periodically reviewed by the university IT team and study abroad advisors to help improve future responses. Note that there are no backups or recovery mechanisms in place for the feedback data, and the system is not necessarily supported by automated testing frameworks.
  # Fig.2 : Architecture Design
 
-![image](https://github.com/user-attachments/assets/8f34fa83-75ac-4eaf-9fe8-946f3ab62e52)
+![se 3](https://github.com/user-attachments/assets/bf91e10a-1a70-4629-aa31-37a0d87677dd)
 
 # 5. Other Nonfunctional Requirements
 # 5.1 Performance Requirements
