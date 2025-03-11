@@ -16,6 +16,7 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 ---
 
 # Table of Contents
+## **Revision History**
 
 <p style="margin-left: 20px;">
 1 <a href="#1-introduction">Introduction</a><br>
@@ -48,6 +49,13 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 6 <a href="#6-other-requirements">Other Requirements</a><br>
 7 <a href="#7-appendices">Appendices</a>
 </p>
+
+## **Revision History**
+| Name | Date | Reason for Changes | Version |
+|------|------|-------------------|---------|
+| [Author Name] | [Date] | Initial Draft | 0.|
+| [Reviewer Name] | [Date] | Updates based on feedback | 0.|
+| [Approver Name] | [Date] | Finalized Version | 0|
 
 
   
