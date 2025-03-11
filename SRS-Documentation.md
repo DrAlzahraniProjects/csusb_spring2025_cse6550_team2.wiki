@@ -6,7 +6,10 @@ SE CSUSB Study Abroad chatbot
 
 Prepared by
 
-Name: Konda, Sathish([sathish.konda6791@coyote.csusb.edu](sathish.konda6791@coyote.csusb.edu))
+| Name | e-mail |
+|------|----------------------------------|
+| Sathish Konda | ([sathish.konda6791@coyote.csusb.edu](sathish.konda6791@coyote.csusb.edu))
+|Konijeti, Balaji|([balaji.konijeti2550@coyote.csusb.edu](balaji.konijeti2550@coyote.csusb.edu))
 
 Group Name: [csusb_spring2025_cse6550_team2](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team2)
 
@@ -55,22 +58,6 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 | Name | Date | Reason for Changes | Version |
 |------|------|-------------------|---------|
 | Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 953b59a |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 22cbc29 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | c8a1117 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 9f3ef1e |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | a4649f8 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 18c38d5 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 35e8436 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 482809e |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 5d5ccc3 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 447f575 |
-| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | e311b7e |
-| Balaji Beta | 2025-03-03 | Updated SRS Documentation (markdown) | 40a7e54 |
-| Balaji Beta | 2025-02-26 | This document provides a clear, structured, and concise overview of the CSUSB Study Abroad Agent. Future updates will focus on improving AI response quality, security, and scalability to enhance the user experience. | 5d10a29 |
-| Balaji Beta | 2025-02-26 | Updated SRS Documentation (markdown) | ea00a01 |
-| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | cf3abac |
-| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | 65addd9 |
-| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | 3be4ee3 |
 | Sathish Konda | 2025-02-19 | Created SRS Documentation (markdown) | [Initial] |
 
 
