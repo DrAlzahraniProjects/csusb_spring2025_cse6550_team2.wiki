@@ -51,11 +51,29 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 </p>
 
 ## **Revision History**
+# Software Requirements Specification (SRS)
+
+## **Revision History**
 | Name | Date | Reason for Changes | Version |
 |------|------|-------------------|---------|
-| [Author Name] | [Date] | Initial Draft | 0.|
-| [Reviewer Name] | [Date] | Updates based on feedback | 0.|
-| [Approver Name] | [Date] | Finalized Version | 0|
+| Sathish Konda | 17 minutes ago | Updated SRS Documentation (markdown) | 953b59a |
+| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | 22cbc29 |
+| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | c8a1117 |
+| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | 9f3ef1e |
+| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | a4649f8 |
+| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 18c38d5 |
+| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 35e8436 |
+| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 482809e |
+| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 5d5ccc3 |
+| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 447f575 |
+| Sathish Konda | 7 hours ago | Updated SRS Documentation (markdown) | e311b7e |
+| Balaji Beta | Last week | Updated SRS Documentation (markdown) | 40a7e54 |
+| Balaji Beta | 2 weeks ago | This document provides a clear, structured, and concise overview of the CSUSB Study Abroad Agent. Future updates will focus on improving AI response quality, security, and scalability to enhance the user experience. | 5d10a29 |
+| Balaji Beta | 2 weeks ago | Updated SRS Documentation (markdown) | ea00a01 |
+| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | cf3abac |
+| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | 65addd9 |
+| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | 3be4ee3 |
+| Sathish Konda | 3 weeks ago | Created SRS Documentation (markdown) | [Initial] |
 
 
   
