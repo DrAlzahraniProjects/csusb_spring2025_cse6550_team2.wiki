@@ -54,24 +54,25 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 
 | Name | Date | Reason for Changes | Version |
 |------|------|-------------------|---------|
-| Sathish Konda | 17 minutes ago | Updated SRS Documentation (markdown) | 953b59a |
-| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | 22cbc29 |
-| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | c8a1117 |
-| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | 9f3ef1e |
-| Sathish Konda | 5 hours ago | Updated SRS Documentation (markdown) | a4649f8 |
-| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 18c38d5 |
-| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 35e8436 |
-| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 482809e |
-| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 5d5ccc3 |
-| Sathish Konda | 6 hours ago | Updated SRS Documentation (markdown) | 447f575 |
-| Sathish Konda | 7 hours ago | Updated SRS Documentation (markdown) | e311b7e |
-| Balaji Beta | Last week | Updated SRS Documentation (markdown) | 40a7e54 |
-| Balaji Beta | 2 weeks ago | This document provides a clear, structured, and concise overview of the CSUSB Study Abroad Agent. Future updates will focus on improving AI response quality, security, and scalability to enhance the user experience. | 5d10a29 |
-| Balaji Beta | 2 weeks ago | Updated SRS Documentation (markdown) | ea00a01 |
-| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | cf3abac |
-| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | 65addd9 |
-| Sathish Konda | 3 weeks ago | Updated SRS Documentation (markdown) | 3be4ee3 |
-| Sathish Konda | 3 weeks ago | Created SRS Documentation (markdown) | [Initial] |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 953b59a |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 22cbc29 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | c8a1117 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 9f3ef1e |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | a4649f8 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 18c38d5 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 35e8436 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 482809e |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 5d5ccc3 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | 447f575 |
+| Sathish Konda | 2025-03-10 | Updated SRS Documentation (markdown) | e311b7e |
+| Balaji Beta | 2025-03-03 | Updated SRS Documentation (markdown) | 40a7e54 |
+| Balaji Beta | 2025-02-26 | This document provides a clear, structured, and concise overview of the CSUSB Study Abroad Agent. Future updates will focus on improving AI response quality, security, and scalability to enhance the user experience. | 5d10a29 |
+| Balaji Beta | 2025-02-26 | Updated SRS Documentation (markdown) | ea00a01 |
+| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | cf3abac |
+| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | 65addd9 |
+| Sathish Konda | 2025-02-19 | Updated SRS Documentation (markdown) | 3be4ee3 |
+| Sathish Konda | 2025-02-19 | Created SRS Documentation (markdown) | [Initial] |
+
 
 
   
@@ -122,7 +123,7 @@ The CSUSB Study Abroad Agent is a web application built with Streamlit and Pytho
 The CSUSB Study Abroad Agent offers advanced AI features but has some limitations. It relies on the Groq API, so its performance depends on the API's uptime and rate limits. The system must follow these limits to prevent too many requests from overwhelming it. It also needs strong security measures to handle user input safely and avoid vulnerabilities like injection attacks or unauthorized access. Finally, the agent must comply with university data privacy policies and not store personal information.
 
 # 2.6 User Documentation
-To assist users in understanding and effectively using the chatbot, comprehensive documentation is provided. This includes an integrated FAQ section within the chatbot interface, allowing students to quickly find answers to common questions. Additionally, a user manual is available for CSUSB staff, detailing procedures for updating chatbot responses and troubleshooting common issues. Developers and IT administrators are provided with technical documentation covering deployment, API integration, and security protocols to ensure proper maintenance of the system.
+To assist users in understanding and effectively using the chatbot, comprehensive documentation is provided. This includes Readme and SRS Document where user get to know all about the csusb study abroad chatbot .These documents ensure that both end-user and developers have everything they need to easily understand, install, and use the chatbot. Whether accessing quick study abroad information or contributing to improvements, users can rely on these resources for guidance.
 
 # 2.7 Assumptions and Dependencies
 The success of the CSUSB Study Abroad Agent depends on a few key assumptions and dependencies. We assume that CSUSB’s servers and IT systems are always available and stable, so users can reliably access the agent. We also assume that the agent will be built using Python and hosted on CSUSB servers, which support an API-based virtual assistant. Additionally, the project depends on third-party libraries for natural language processing and machine learning, which will need regular updates to stay compatible and secure. These factors guide the project's development and ensure that the agent works as intended.
