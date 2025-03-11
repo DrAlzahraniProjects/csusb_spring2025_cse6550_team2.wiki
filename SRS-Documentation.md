@@ -51,9 +51,7 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 </p>
 
 ## **Revision History**
-# Software Requirements Specification (SRS)
 
-## **Revision History**
 | Name | Date | Reason for Changes | Version |
 |------|------|-------------------|---------|
 | Sathish Konda | 17 minutes ago | Updated SRS Documentation (markdown) | 953b59a |
