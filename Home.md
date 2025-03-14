@@ -13,11 +13,11 @@ The **CSUSB Study Abroad Chatbot** is an AI-powered assistant designed to help s
 
 ## Questions the Chatbot Can Answer
 
-### What study abroad programs are offered through CSUSB?
-### Are there specific scholarships for CSUSB students studying abroad?
-### How can I find partner universities for direct enrollment through CSUSB?
-### Does CSUSB provide assistance with obtaining a visa for studying abroad?
-### Can I study abroad in a country where English is not the primary language?
+ - What study abroad programs are offered through CSUSB?
+ - Are there specific scholarships for CSUSB students studying abroad?
+ - How can I find partner universities for direct enrollment through CSUSB?
+ - Does CSUSB provide assistance with obtaining a visa for studying abroad?
+ - Can I study abroad in a country where English is not the primary language?
 
 ## Questions the Chatbot Cannot Answer
 
