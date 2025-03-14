@@ -11,7 +11,7 @@ The **CSUSB Study Abroad Chatbot** is an AI-powered assistant designed to help s
 - Helps students find information on available scholarships and funding options
 - Offers general advice on preparing for international study experiences
 
-## Questions the Chatbot Can Answer
+## List of questions the Chatbot Can Answer
 
  - What study abroad programs are offered through CSUSB?
  - Are there specific scholarships for CSUSB students studying abroad?
@@ -19,10 +19,10 @@ The **CSUSB Study Abroad Chatbot** is an AI-powered assistant designed to help s
  - Does CSUSB provide assistance with obtaining a visa for studying abroad?
  - Can I study abroad in a country where English is not the primary language?
 
-## Questions the Chatbot Cannot Answer
+## List of questions the Chatbot Cannot Answer
 
-### Is there a set schedule for the next Study Abroad 101 information sessions?
-### What are the exact application deadlines for all study abroad programs at CSUSB?
-### Can you provide a full list of partner universities that CSUSB has agreements with?
-### Does the CSUSB website have a list of study abroad scholarships from external organizations?
-### What is the internal deadline for the Fulbright Scholarship at CSUSB?
+ - What is the meaning of life, and how does studying abroad contribute to it?
+ - If a tree falls in a foreign country and no one is around to hear it, does it make a sound?
+ - What will the world look like in 1,000 years, and how will study abroad programs evolve?
+ - How do you reconcile the existence of suffering with the pursuit of global education?
+ - Can you prove that reality is not a simulation, and if it is, how does studying abroad fit into it?
