@@ -53,17 +53,5 @@ This document provides an overview of the project structure and the files used w
 | `requirements.txt`       | List of required Python packages — used for setting up the environment via pip.                                                                   |
 | `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
 
-## Contributions
-
-   -Here  the contribution for project  of each team member for this week.
-  
-| Member Name             | Work/Responsibilities   |
-|-------------------------|---------------------------------------|
-| **Goswami, Jainam Kiritkumar** | Task A, Task B                   |
-| **Konda, Sathish**       | Worked on wiki for file/folder, team contribution tables , Minor improvements on  dockerfile                   |
-| **Konijeti, Balaji**     | Task E, Task F                       |
-| **Kasam, Nikhil Reddy**  | Task G, Task H                       |
-| **Faika, Jannatul**      | Task I, Task J                       |
-| **Kaiwusaier, Ceaser**   | Response Time Limit (3 seconds),Error Handling, Minor Improvements                      |
-| **Kelly, Nathan Alan**   | Task M, Task N                       |
+                 
 
