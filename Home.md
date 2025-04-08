@@ -42,7 +42,7 @@ This document provides an overview of the project structure and the files used w
 | `output.json`            | JSON file containing processed results such as text content, predictions, or metadata.                                                            |
 | `build_embeddings.py`    | Script to convert text data into embeddings using NLP models and build the FAISS index.                                                           |
 | `goabroad_spider.py`     | Scrapy spider crawls goabroad.csusb.edu, extracts metadata, cleans and segments text, and follows internal links.                                                                |
-| `.gitattributes`         | Git configuration file for handling text encoding, line endings, and merge rules.                                                                |
+| `.gitattributes`         | it change line endings for shell scripts .                                                                |
 | `.gitignore`             | Lists files and directories to be excluded from version control (e.g., temporary files).                                                          |                                                          |
 | `Dockerfile`             | Defines the container image for running the application with all dependencies pre-installed.                                                      |
 | `README.md`              | Markdown documentation file that explains the project, setup instructions, and usage.                                                             |
