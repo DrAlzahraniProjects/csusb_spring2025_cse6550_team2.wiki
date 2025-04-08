@@ -54,7 +54,9 @@ This document provides an overview of the project structure and the files used w
 | `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
 
 ## Contributions
-   -Here  the contribution for project  of each team for this week.  
+
+   -Here  the contribution for project  of each team member for this week.
+  
 | Member Name             | Work/Responsibilities   |
 |-------------------------|---------------------------------------|
 | **Goswami, Jainam Kiritkumar** | Task A, Task B                   |
