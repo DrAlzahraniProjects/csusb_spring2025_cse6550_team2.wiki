@@ -58,10 +58,10 @@ This document provides an overview of the project structure and the files used w
 | Member Name             | Work/Responsibilities   |
 |-------------------------|---------------------------------------|
 | **Goswami, Jainam Kiritkumar** | Task A, Task B                   |
-| **Konda, Sathish**       | Worked on wiki for file/folder, team contribution tables , Minor improvements on                     |
+| **Konda, Sathish**       | Worked on wiki for file/folder, team contribution tables , Minor improvements on  dockerfile                   |
 | **Konijeti, Balaji**     | Task E, Task F                       |
 | **Kasam, Nikhil Reddy**  | Task G, Task H                       |
 | **Faika, Jannatul**      | Task I, Task J                       |
-| **Kaiwusaier, Ceaser**   | Response Time Limit (3 seconds),Error Handling,Minor Improvements                      |
+| **Kaiwusaier, Ceaser**   | Response Time Limit (3 seconds),Error Handling, Minor Improvements                      |
 | **Kelly, Nathan Alan**   | Task M, Task N                       |
 
