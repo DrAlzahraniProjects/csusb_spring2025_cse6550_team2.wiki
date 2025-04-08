@@ -53,3 +53,4 @@ This document provides an overview of the project structure and the files used w
 | `requirements.txt`       | List of required Python packages — used for setting up the environment via pip.                                                                   |
 | `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
 
+## Contributions
