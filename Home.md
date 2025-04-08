@@ -54,14 +54,14 @@ This document provides an overview of the project structure and the files used w
 | `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
 
 ## Contributions
-   -Here  the work of each team for this week  
-| Member Name             | Team progress log (Since Monday 1 PM) |
+   -Here  the contribution for project  of each team for this week.  
+| Member Name             | Work/Responsibilities   |
 |-------------------------|---------------------------------------|
 | **Goswami, Jainam Kiritkumar** | Task A, Task B                   |
-| **Konda, Sathish**       | Task C, Task D                       |
+| **Konda, Sathish**       | Worked on wiki for file/folder, team contribution tables , Minor improvements on                     |
 | **Konijeti, Balaji**     | Task E, Task F                       |
 | **Kasam, Nikhil Reddy**  | Task G, Task H                       |
 | **Faika, Jannatul**      | Task I, Task J                       |
-| **Kaiwusaier, Ceaser**   | Task K, Task L                       |
+| **Kaiwusaier, Ceaser**   | Response Time Limit (3 seconds),Error Handling,Minor Improvements                      |
 | **Kelly, Nathan Alan**   | Task M, Task N                       |
 
