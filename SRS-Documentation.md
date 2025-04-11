@@ -120,7 +120,8 @@ The CSUSB Study Abroad Agent features an intuitive and user-friendly interface d
  
 # Fig.1 : Low Fidelity Design For CSUSB Study Abroad Chatbot
 
-![image](https://github.com/user-attachments/assets/144a9fc8-7b76-4b34-a085-7577fcc3db9c)
+
+![image](https://github.com/user-attachments/assets/bd54d328-b6b1-4954-a966-71de64ff54e4)
 
 
 
