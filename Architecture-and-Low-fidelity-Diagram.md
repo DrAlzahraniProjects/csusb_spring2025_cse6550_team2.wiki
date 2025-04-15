@@ -7,4 +7,4 @@ This is a basic mockup of the app's appearance.
 
 This is a basic flowchart of how the AI chatbot will work.
 
-![SE2 drawio](https://github.com/user-attachments/assets/deb766d0-0ead-4f5a-9f78-16e62d62345e)
+![SE Architecture](https://github.com/user-attachments/assets/7d0b5b6e-4d64-47f5-a188-83fc34cdbb17)
