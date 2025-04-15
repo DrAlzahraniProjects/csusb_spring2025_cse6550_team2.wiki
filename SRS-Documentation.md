@@ -142,10 +142,10 @@ The chatbot processes and responds to student questions about study abroad oppor
 # 4.2 System Feature 2: Feedback Mechanism
 To ensure continuous improvement, the chatbot includes a feedback system where students can rate responses for relevance and accuracy. After receiving an answer, users can give feedback with a thumbs up or thumbs down or select a predefined reason, such as "Information is outdated" or "Response is unclear." This feedback is stored in a database and periodically reviewed by the university IT team and study abroad advisors to help improve future responses. Note that there are no backups or recovery mechanisms in place for the feedback data, and the system is not necessarily supported by automated testing frameworks.
  # Fig.2 : Architecture Design
+![SE Architecture](https://github.com/user-attachments/assets/06169a09-be00-4b31-bca5-eeb82269f179)
 
-![se 3](https://github.com/user-attachments/assets/bf91e10a-1a70-4629-aa31-37a0d87677dd)
-
-# 5. Other Nonfunctional Requirements
+# 5. Other Nonfunction
+al Requirements
 # 5.1 Performance Requirements
 The CSUSB Study Abroad Agent responds in under three seconds per query and can handle at least 100 users at once without slowing down, thanks to caching. It also maintains 99.9% uptime, even during busy times like study abroad application deadlines.
 
