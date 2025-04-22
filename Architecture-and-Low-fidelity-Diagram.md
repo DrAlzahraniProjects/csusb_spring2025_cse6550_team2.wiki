@@ -2,7 +2,9 @@
 
 This is a basic mockup of the app's appearance.
 
-![image](https://github.com/user-attachments/assets/bd54d328-b6b1-4954-a966-71de64ff54e4)
+![Image ](https://github.com/user-attachments/assets/6b13f9c1-ae4e-42eb-8ff1-970ad1b691af)
+
+
 ## Architecture Diagram
 
 This is a basic flowchart of how the AI chatbot will work.
