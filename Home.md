@@ -50,7 +50,6 @@ This document provides an overview of the project structure and the files used w
 | `cleanup.sh`             | Prune unused Docker images and containers.                                                                        |
 | `flowchart.svg`          | Diagram illustrating the project architecture and workflow — helpful for visual understanding.                                                    |
 | `launch.sh`              | Shell script that launches the application or supporting services like the web server.                                                            |
-| `progress.md`          | It defines the contribution for project of each team members for that week
 | `requirements.txt`       | List of required Python packages — used for setting up the environment via pip.                                                                   |
 | `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
 
