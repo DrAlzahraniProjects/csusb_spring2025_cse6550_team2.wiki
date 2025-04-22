@@ -121,12 +121,15 @@ The CSUSB Study Abroad Agent features an intuitive and user-friendly interface d
 # Fig.1 : Low Fidelity Design For CSUSB Study Abroad Chatbot
 
 
-![image](https://github.com/user-attachments/assets/bd54d328-b6b1-4954-a966-71de64ff54e4)
+![Image](https://github.com/user-attachments/assets/1fd53246-d070-4d6b-860b-309610d2faca)
+
+
+
 
 
 
 # 3.2 Hardware Interfaces
-The CSUSB Study Abroad Agent does not require specialized hardware for model processing, as all model hardware is managed by Groq. Our only hardware requirements involve hosting the application locally or on a server. While Jupyter notebooks can be used for running the app or containing documentation, they are not intended for testing or development. Additionally, instead of using a database API, the agent scrapes the website and converts the data into a vector database for efficient querying.
+The CSUSB Study Abroad Agent does not require specialized hardware for model processing, as all model hardware is managed by Groq. Our only hardware requirements involve hosting the application locally or on a server. While google colab can be used for running the app or containing documentation, they are not intended for testing or development. Additionally, instead of using a database API, the agent scrapes the website and converts the data into a vector database for efficient querying.
 
 # 3.3 Software Interfaces
 The CSUSB Study Abroad Agent is built using Python and the Streamlit framework for its user interface, and it is packaged in a Docker container for local deployment on CSUSB servers. It interacts with the Groq AI system via real-time API calls to generate responses. Users access the agent through a modern web browser, with no additional software required. Note that in this deployment, the agent is hosted locally using Docker, and communications are not encrypted with HTTPS.
