@@ -43,7 +43,6 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 &nbsp;&nbsp;&nbsp;&nbsp;3.4 <a href="#34-communication-interfaces">Communication Interfaces</a><br>
 4 <a href="#4-system-features">System Features</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;4.1 <a href="#41-system-feature-1-query-answering">System Feature 1: Query Answering</a><br>
-&nbsp;&nbsp;&nbsp;&nbsp;4.2 <a href="#42-system-feature-2-feedback-mechanism">System Feature 2: Feedback Mechanism</a><br>
 5 <a href="#5-other-nonfunctional-requirements">Other Nonfunctional Requirements</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;5.1 <a href="#51-performance-requirements">Performance Requirements</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;5.2 <a href="#52-safety-requirements">Safety Requirements</a><br>
