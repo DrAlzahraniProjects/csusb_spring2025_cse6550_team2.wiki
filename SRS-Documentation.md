@@ -43,6 +43,7 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 &nbsp;&nbsp;&nbsp;&nbsp;3.4 <a href="#34-communication-interfaces">Communication Interfaces</a><br>
 4 <a href="#4-system-features">System Features</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;4.1 <a href="#41-system-feature-1-query-answering">System Feature 1: Query Answering</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;4.1 <a href="#42-system-feature-2-clickable-citation-links">System Feature 2: Clickable Citation Links</a><br>
 5 <a href="#5-other-nonfunctional-requirements">Other Nonfunctional Requirements</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;5.1 <a href="#51-performance-requirements">Performance Requirements</a><br>
 &nbsp;&nbsp;&nbsp;&nbsp;5.2 <a href="#52-safety-requirements">Safety Requirements</a><br>
@@ -140,6 +141,8 @@ The CSUSB Study Abroad Agent communicates with the AI processing service using R
 # 4. System Features
 # 4.1 System Feature 1: Query Answering
 The chatbot processes and responds to student questions about study abroad opportunities. It uses NLP to understand the question, extracts key information, and sends an API request to the Groq AI model for a context-aware answer. It can handle various queries—from general program details to specific issues like visas, scholarships, and cultural adaptation—and remembers previous messages to maintain a coherent conversation. Note that the system is not designed for FERPA/GDPR compliance and does not need to support 500 concurrent users.
+# 4.2 System Feature 2: Clickable Citation Links
+After providing an answer, the chatbot automatically appends a “References” section listing clickable citation links to the CSUSB Education Abroad pages that were used to generate its response. Each link corresponds to a specific document or program page retrieved from the vector store, giving students direct access to the original source material for verification and deeper exploration. This approach not only boosts transparency and trust in the information provided but also helps users navigate directly to official program details, application deadlines, and additional resources on the CSUSB site. By integrating citations into every reply, the system ensures that students can effortlessly follow up on any point, confirm accuracy, and access the full context behind each recommendation.
 
  # Fig.2 : Architecture Design
 ![SE Architecture](https://github.com/user-attachments/assets/06169a09-be00-4b31-bca5-eeb82269f179)
