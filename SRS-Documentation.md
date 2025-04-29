@@ -142,8 +142,6 @@ The CSUSB Study Abroad Agent communicates with the AI processing service using R
 # 4.1 System Feature 1: Query Answering
 The chatbot processes and responds to student questions about study abroad opportunities. It uses NLP to understand the question, extracts key information, and sends an API request to the Groq AI model for a context-aware answer. It can handle various queries—from general program details to specific issues like visas, scholarships, and cultural adaptation—and remembers previous messages to maintain a coherent conversation. Note that the system is not designed for FERPA/GDPR compliance and does not need to support 500 concurrent users.
 
-# 4.2 System Feature 2: Feedback Mechanism
-To ensure continuous improvement, the chatbot includes a feedback system where students can rate responses for relevance and accuracy. After receiving an answer, " This feedback is stored in a database and periodically reviewed by the university IT team and study abroad advisors to help improve future responses. Note that there are no backups or recovery mechanisms in place for the feedback data, and the system is not necessarily supported by automated testing frameworks.
  # Fig.2 : Architecture Design
 ![SE Architecture](https://github.com/user-attachments/assets/06169a09-be00-4b31-bca5-eeb82269f179)
 
