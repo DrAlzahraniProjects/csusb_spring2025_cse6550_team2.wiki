@@ -46,12 +46,14 @@ This document provides an overview of the project structure and the files used w
 | `.gitignore`             | Lists files and directories to be excluded from version control (e.g., temporary files).                                                          |                                                          |
 | `Dockerfile`             | Sets up a Python environment with Apache to proxy requests to a Streamlit app, installing dependencies and configuring theming and port settings..                                                      |
 | `README.md`              | Markdown documentation file that explains the project, setup instructions, and usage.                                                             |
-| `app.py`                 | Main application backend script for handling user queries and interacting with the index.                                                         |
+| `app.py`                 | Handles launching scraper and apache .                                                           |
+| `chatbot.py`                 | Main application backend script for handling user queries and interacting with the index.                                                         |
 | `cleanup.sh`             | Prune unused Docker images and containers.                                                                        |
+| `colab.ipynb`            | Describes how chatbot works and an alternative way to run app  .                                                           |
 | `flowchart.svg`          | Diagram illustrating the project architecture and workflow — helpful for visual understanding.                                                    |
 | `launch.sh`              | Shell script that launches the application or supporting services like the web server.                                                            |
 | `requirements.txt`       | List of required Python packages — used for setting up the environment via pip.                                                                   |
-| `websocket_server.py`    | Handles real-time communication between the client and server using WebSocket protocol.                                                           |
+
 
                  
 
